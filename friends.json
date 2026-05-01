@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Aaron",
+    "birthday": "01-05",
+    "mbti": "ENTJ",
+    "gender": "男",
+    "email": "aafeng@deloittecn.com.cn"
+  },
+  {
+    "name": "Yiheng",
+    "birthday": "02-02",
+    "mbti": "ENFP",
+    "gender": "男",
+    "email": "yohjin@deloittecn.com.cn"
+  },
+  {
+    "name": "Jiajun",
+    "birthday": "03-05",
+    "mbti": "ENTJ",
+    "gender": "男",
+    "email": "jiajunli@deloittecn.com.cn"
+  },
+  {
+    "name": "Fiona",
+    "birthday": "05-01",
+    "mbti": "ESTJ",
+    "gender": "女",
+    "email": "174635213@qq.com"
+  },
+  {
+    "name": "Yubo",
+    "birthday": "04-01",
+    "mbti": "ISTP",
+    "gender": "男",
+    "email": "yubdeng@deloittecn.com.cn"
+  },
+  {
+    "name": "Cynthia",
+    "birthday": "04-01",
+    "mbti": "ESTP",
+    "gender": "女",
+    "email": "cycai@deloittecn.com.cn"
+  },
+  {
+    "name": "Vivien",
+    "birthday": "05-12",
+    "mbti": "ESFJ",
+    "gender": "女",
+    "email": "vivizhou@deloittecn.com.cn"
+  },
+  {
+    "name": "Sherry",
+    "birthday": "09-01",
+    "mbti": "ISTP",
+    "gender": "女",
+    "email": "smei@deloittecn.com.cn"
+  },
+  {
+    "name": "Wendy",
+    "birthday": "09-10",
+    "mbti": "INFP",
+    "gender": "女",
+    "email": "wendshi@deloittecn.com.cn"
+  },
+  {
+    "name": "Shuting",
+    "birthday": "09-17",
+    "mbti": "ISTP",
+    "gender": "女",
+    "email": "shuthan@deloittecn.com.cn"
+  },
+  {
+    "name": "Nicole",
+    "birthday": "09-28",
+    "mbti": "ISTP",
+    "gender": "女",
+    "email": "nicozhao@deloittecn.com.cn"
+  },
+  {
+    "name": "Catherine",
+    "birthday": "12-24",
+    "mbti": "ISTJ",
+    "gender": "女",
+    "email": "catxu@deloittecn.com.cn"
+  }
+]
